@@ -61,6 +61,7 @@ body {
 .report-main { font-size: 17px; }
 .report-wait { font-size: 22px; font-weight: bold; color: var(--good); white-space: nowrap; padding-left: 12px; }
 .report-age { color: var(--muted); font-size: 13px; }
+.field-note-text { margin-top: 4px; font-size: 15px; }
 
 form label { display: block; margin: 12px 0; font-weight: bold; }
 form input, form select {

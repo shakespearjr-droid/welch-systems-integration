@@ -28,6 +28,9 @@
      BadgeClaim    { id, name, contact, route, claimedAt }
      SponsorInquiry{ id, tier, org, name, contact, route, sentAt }
      Sponsor       { name, tier, url }   (live sponsors, curated)
+     FieldNote     { id, store, city, minutes, note, notedAt }
+                   (added by William's team through the locked
+                   backend endpoint; the board only reads them)
    ============================================================ */
 
 const LineBoardData = (() => {
@@ -164,6 +167,15 @@ const LineBoardData = (() => {
     return read(KEYS.sponsors);
   }
 
+  /* Field notes live only on the shared backend. There is no
+     local copy: if the backend cannot be reached, the section
+     simply shows as empty. */
+  async function listFieldNotes() {
+    const remote = await callBackend("/field-notes");
+    if (remote && Array.isArray(remote.fieldNotes)) return remote.fieldNotes;
+    return [];
+  }
+
   return {
     listReports,
     addReport,
@@ -171,5 +183,6 @@ const LineBoardData = (() => {
     addBadgeClaim,
     addSponsorInquiry,
     listSponsors,
+    listFieldNotes,
   };
 })();

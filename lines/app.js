@@ -57,6 +57,33 @@ async function renderBoard() {
   }
 }
 
+async function renderFieldNotes() {
+  const list = document.getElementById("field-notes-list");
+  const empty = document.getElementById("field-notes-empty");
+  const notes = await LineBoardData.listFieldNotes();
+  list.innerHTML = "";
+  empty.hidden = notes.length > 0;
+  for (const n of notes) {
+    const row = document.createElement("div");
+    row.className = "report-row";
+    let html =
+      '<div><div class="report-main">' +
+      escapeHtml(n.store) + " &middot; " + escapeHtml(n.city) +
+      '</div><div class="report-age">' +
+      "Field note &middot; " + ageText(n.notedAt) +
+      "</div>";
+    if (n.note) {
+      html += '<div class="field-note-text">' + escapeHtml(n.note) + "</div>";
+    }
+    html += "</div>";
+    if (n.minutes !== null && n.minutes !== undefined) {
+      html += '<div class="report-wait">' + Number(n.minutes) + " min</div>";
+    }
+    row.innerHTML = html;
+    list.appendChild(row);
+  }
+}
+
 async function renderSupporters() {
   const wall = document.getElementById("supporter-wall");
   const empty = document.getElementById("supporter-empty");
@@ -109,9 +136,11 @@ function wireRoute(prefix, state, paypalDetail) {
 
 document.addEventListener("DOMContentLoaded", () => {
   renderBoard();
+  renderFieldNotes();
   renderSupporters();
   renderSponsors();
   setInterval(renderBoard, 60000);
+  setInterval(renderFieldNotes, 60000);
 
   document.getElementById("report-form").addEventListener("submit", async (e) => {
     e.preventDefault();
