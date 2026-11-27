@@ -4,6 +4,19 @@
 
 const REPORT_TTL_MS = 90 * 60 * 1000; // reports fade after 90 minutes
 const CASHTAG = "$Shakespearjr";
+const PAYPAL_MERCHANT_ID = "8CJW2LF4GEW74";
+const PAYPAL_BADGE_URL =
+  "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=" +
+  PAYPAL_MERCHANT_ID +
+  "&item_name=" +
+  encodeURIComponent("Line Board Supporter Badge") +
+  "&amount=1.00&currency_code=USD";
+const PAYPAL_SPONSOR_URL =
+  "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=" +
+  PAYPAL_MERCHANT_ID +
+  "&item_name=" +
+  encodeURIComponent("Line Board Sponsorship") +
+  "&currency_code=USD";
 
 function escapeHtml(text) {
   return String(text)
@@ -77,7 +90,7 @@ async function renderSponsors() {
 }
 
 /* Route picker shared by the badge and sponsor forms. */
-function wireRoute(prefix, state) {
+function wireRoute(prefix, state, paypalDetail) {
   const cashBtn = document.getElementById(prefix + "-route-cashapp");
   const payBtn = document.getElementById(prefix + "-route-paypal");
   const detail = document.getElementById(prefix + "-route-detail");
@@ -88,7 +101,7 @@ function wireRoute(prefix, state) {
     detail.textContent =
       route === "Cash App"
         ? "Send to Cash App cashtag " + CASHTAG + " after we confirm your claim."
-        : "We will send you the PayPal details in our follow up.";
+        : paypalDetail;
   }
   cashBtn.addEventListener("click", () => pick("Cash App"));
   payBtn.addEventListener("click", () => pick("PayPal"));
@@ -117,7 +130,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   const badgeState = { route: null };
-  wireRoute("badge", badgeState);
+  wireRoute("badge", badgeState, "After you claim, a button here takes you straight to PayPal to send your dollar.");
   document.getElementById("badge-form").addEventListener("submit", async (e) => {
     e.preventDefault();
     const msg = document.getElementById("badge-msg");
@@ -131,15 +144,20 @@ document.addEventListener("DOMContentLoaded", () => {
       route: badgeState.route,
     });
     e.target.reset();
-    msg.textContent =
-      badgeState.route === "Cash App"
-        ? "Claim recorded. Send your dollar to " + CASHTAG + " on Cash App and we will match it to your badge name."
-        : "Claim recorded. We will follow up with the PayPal details to finish your badge.";
+    if (badgeState.route === "Cash App") {
+      msg.textContent =
+        "Claim recorded. Send your dollar to " + CASHTAG + " on Cash App and we will match it to your badge name.";
+    } else {
+      msg.innerHTML =
+        "Claim recorded. Now send your dollar on PayPal: " +
+        '<a class="btn primary" href="' + PAYPAL_BADGE_URL + '" target="_blank" rel="noopener">Send $1 with PayPal</a>' +
+        " We match the payment to your badge name.";
+    }
     renderSupporters();
   });
 
   const sponsorState = { route: null, tier: null };
-  wireRoute("sponsor", sponsorState);
+  wireRoute("sponsor", sponsorState, "After you send, a button here takes you straight to PayPal. Enter the tier price we confirm with you.");
   document.querySelectorAll(".tier").forEach((btn) => {
     btn.addEventListener("click", () => {
       document.querySelectorAll(".tier").forEach((b) => b.classList.remove("selected"));
@@ -168,7 +186,13 @@ document.addEventListener("DOMContentLoaded", () => {
       route: sponsorState.route,
     });
     e.target.reset();
-    msg.textContent =
-      "Inquiry sent for " + sponsorState.tier + ". We follow up with payment details; nothing is charged on this page.";
+    if (sponsorState.route === "PayPal") {
+      msg.innerHTML =
+        "Inquiry sent for " + escapeHtml(sponsorState.tier) + ". We confirm your tier price with you first, and when you are ready you pay straight through PayPal: " +
+        '<a class="btn primary" href="' + PAYPAL_SPONSOR_URL + '" target="_blank" rel="noopener">Pay with PayPal</a>';
+    } else {
+      msg.textContent =
+        "Inquiry sent for " + sponsorState.tier + ". We follow up with payment details; nothing is charged on this page.";
+    }
   });
 });
