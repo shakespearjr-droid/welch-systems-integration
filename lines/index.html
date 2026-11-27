@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How Long Is the Line? Live Store Line Wait Times, Reported by Shoppers Standing in Them</title>
+<meta name="description" content="The Line Board: live store line and checkout wait times, reported by shoppers standing in them. Check the wait before you go, and report the line you are in.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand">The Line Board</div>
+    <div class="tagline">By Welch Systems Integration</div>
+  </div>
+</header>
+
+<div class="season-banner">
+  <div class="wrap">Black Friday Line Check: shoppers are reporting live waits right now. Check before you go.</div>
+</div>
+
+<main class="wrap">
+
+  <section class="hero">
+    <h1>How long is the line?</h1>
+    <p class="hero-sub">Live store line wait times, reported by shoppers standing in them. No more guessing, no more parking lot laps. See the wait, pick the shortest line, and add your own report so the next shopper knows.</p>
+  </section>
+
+  <section class="card" id="board-card">
+    <h2>Live waits, shortest first</h2>
+    <p class="muted">Reports fade after 90 minutes, so what you see here is fresh. Times are shopper reported estimates, not guarantees. See the accuracy note in the legal section below.</p>
+    <div id="board-list" class="board-list"></div>
+    <p id="board-empty" class="empty-note" hidden>No live reports right now. Be the first to report the line you are standing in.</p>
+  </section>
+
+  <section class="card" id="report-card">
+    <h2>Report the line you are in</h2>
+    <form id="report-form">
+      <label>Store name
+        <input type="text" id="report-store" required maxlength="80" placeholder="Example: Walmart, Target, Lowe's">
+      </label>
+      <label>City and state
+        <input type="text" id="report-city" required maxlength="80" placeholder="Example: Lima, OH">
+      </label>
+      <label>How long is the wait, in minutes?
+        <input type="number" id="report-minutes" required min="0" max="600" step="1" placeholder="Example: 25">
+      </label>
+      <label>What kind of line?
+        <select id="report-kind">
+          <option value="Checkout">Checkout</option>
+          <option value="Entry line">Entry line</option>
+          <option value="Returns">Returns</option>
+          <option value="Pickup">Pickup</option>
+          <option value="Other">Other</option>
+        </select>
+      </label>
+      <button type="submit" class="btn primary">Post my report</button>
+      <p class="form-msg" id="report-msg" role="status"></p>
+    </form>
+  </section>
+
+  <section class="card" id="badge-card">
+    <h2>The $1 Supporter Badge</h2>
+    <div class="badge-art" aria-hidden="true">&#9733;</div>
+    <p>The Line Board is free for everybody, and it stays free. If it saved you a wait, you can claim a supporter badge for one dollar. The badge unlocks nothing. There are no locked features, no premium tier, and no special access. It is a thank you, and it helps keep the board running.</p>
+    <p>How it works: fill in the claim form, pick Cash App or PayPal, and we record your claim. Nothing is charged on this page. You send the dollar yourself using the route you picked, and your badge name goes on the supporter wall below once we match it up. Payment and refund terms are in the legal section.</p>
+    <form id="badge-form">
+      <label>Name for the badge
+        <input type="text" id="badge-name" required maxlength="60" placeholder="The name shown on the supporter wall">
+      </label>
+      <label>Email or phone (so we can match your payment)
+        <input type="text" id="badge-contact" required maxlength="120" placeholder="Email address or phone number">
+      </label>
+      <fieldset class="route-fieldset">
+        <legend>Payment route</legend>
+        <div class="route-buttons">
+          <button type="button" class="btn route-btn" id="badge-route-cashapp">Cash App</button>
+          <button type="button" class="btn route-btn" id="badge-route-paypal">PayPal</button>
+        </div>
+        <p class="route-detail" id="badge-route-detail"></p>
+      </fieldset>
+      <button type="submit" class="btn primary">Claim my badge</button>
+      <p class="form-msg" id="badge-msg" role="status"></p>
+    </form>
+    <h3>Supporter wall</h3>
+    <ul id="supporter-wall" class="wall"></ul>
+    <p id="supporter-empty" class="empty-note">No badges claimed yet. The first name here could be yours.</p>
+  </section>
+
+  <section class="card" id="sponsor-card">
+    <h2>Sponsorships</h2>
+    <p>Local businesses, associations, and groups can sponsor the board. Pick a tier, send your details, and we follow up with payment by Cash App or PayPal. Nothing is charged on this page.</p>
+    <div class="tiers">
+      <button type="button" class="tier" data-tier="Community Sponsor">
+        <span class="tier-name">Community Sponsor</span>
+        <span class="tier-desc">Your name listed on the board as a community sponsor.</span>
+      </button>
+      <button type="button" class="tier" data-tier="Featured Partner">
+        <span class="tier-name">Featured Partner</span>
+        <span class="tier-desc">A highlighted listing with a link to your site.</span>
+      </button>
+      <button type="button" class="tier" data-tier="Association Partner">
+        <span class="tier-name">Association Partner</span>
+        <span class="tier-desc">For trade groups and associations backing the board for their members.</span>
+      </button>
+    </div>
+    <form id="sponsor-form" hidden>
+      <p class="muted">Tier selected: <strong id="sponsor-tier-name"></strong></p>
+      <label>Organization
+        <input type="text" id="sponsor-org" required maxlength="120" placeholder="Business, association, or group name">
+      </label>
+      <label>Your name
+        <input type="text" id="sponsor-name" required maxlength="80" placeholder="The associate sending this">
+      </label>
+      <label>Contact (email or phone)
+        <input type="text" id="sponsor-contact" required maxlength="120" placeholder="Where we send the follow up">
+      </label>
+      <fieldset class="route-fieldset">
+        <legend>Payment route</legend>
+        <div class="route-buttons">
+          <button type="button" class="btn route-btn" id="sponsor-route-cashapp">Cash App</button>
+          <button type="button" class="btn route-btn" id="sponsor-route-paypal">PayPal</button>
+        </div>
+        <p class="route-detail" id="sponsor-route-detail"></p>
+      </fieldset>
+      <button type="submit" class="btn primary">Send sponsorship inquiry</button>
+      <p class="form-msg" id="sponsor-msg" role="status"></p>
+    </form>
+    <h3>Our sponsors</h3>
+    <ul id="sponsor-list" class="wall"></ul>
+    <p id="sponsor-empty" class="empty-note">No sponsors listed yet.</p>
+  </section>
+
+  <section class="card legal" id="legal">
+    <h2>Legal</h2>
+
+    <h3>Terms of use</h3>
+    <p>The Line Board is provided by Welch Systems Integration as a free public information board. By using this page you agree to post only reports and details that are yours to share and that you believe are accurate. Do not post another person's private information. We may remove reports or listings that are abusive, false on their face, or unrelated to store line waits. The board may change or close at any time. This legal section is standard plain language written for this board; it is not a lawyer's review.</p>
+
+    <h3>Accuracy disclaimer</h3>
+    <p>Every wait time on this board is reported by a shopper and is unverified. Waits change by the minute. A listed time is an estimate from one person at one moment, not a promise, not a measurement by the store, and not a guarantee of the wait you will find. Welch Systems Integration is not affiliated with the stores named in reports, and a store's appearance on this board is not an endorsement by that store or by us.</p>
+
+    <h3>Privacy note</h3>
+    <p>If you claim a badge or send a sponsorship inquiry, we keep the name and contact you give us for follow up only: matching your payment, listing your badge or sponsorship, and answering you. We do not sell your information. We do not share it with advertisers. Wait reports ask for a store, a city, and a number of minutes, and nothing else. Do not put personal information in a wait report.</p>
+
+    <h3>Cookie note</h3>
+    <p>This page sets no advertising cookies and runs no ad trackers and no third party analytics trackers. It stores your own reports and form entries in your own browser so the board works on your device. That storage stays on your device and can be cleared by clearing your browser data.</p>
+
+    <h3>Payment and refund terms</h3>
+    <p>No payment is taken on this page. Badge claims and sponsorship inquiries are recorded first, and any payment is sent by you separately through Cash App or PayPal using the details we give you in follow up. Because payments are made inside Cash App or PayPal, a completed payment cannot be reversed by this board. If you send a payment by mistake, contact us through the route you used and we will work with you in good faith; refunds, where possible, are handled inside Cash App or PayPal under their rules, not by this page. Prices for sponsorships are confirmed in the follow up before you pay anything.</p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>The Line Board, by Welch Systems Integration. I may be homeless but I'm not hopeless.</p>
+  </div>
+</footer>
+
+<script src="data-adapter.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
