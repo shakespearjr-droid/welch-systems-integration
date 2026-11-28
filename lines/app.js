@@ -1,1 +1,273 @@
-LyogVGhlIExpbmUgQm9hcmQ6IGZyb250IGVuZCBsb2dpYy4KICAgQWxsIHN0b3JhZ2UgZ29lcyB0aHJvdWdoIExpbmVCb2FyZERhdGEgaW4gZGF0YS1hZGFwdGVyLmpzLgogICBOb3RoaW5nIGluIHRoaXMgZmlsZSB0b3VjaGVzIGxvY2FsU3RvcmFnZSBkaXJlY3RseS4gKi8KCmNvbnN0IFJFUE9SVF9UVExfTVMgPSA5MCAqIDYwICogMTAwMDsgLy8gcmVwb3J0cyBmYWRlIGFmdGVyIDkwIG1pbnV0ZXMKY29uc3QgQ0FTSFRBRyA9ICIkU2hha2VzcGVhcmpyIjsKY29uc3QgUEFZUEFMX01FUkNIQU5UX0lEID0gIjhDSlcyTEY0R0VXNzQiOwpjb25zdCBQQVlQQUxfQkFER0VfVVJMID0KICAiaHR0cHM6Ly93d3cucGF5cGFsLmNvbS9jZ2ktYmluL3dlYnNjcj9jbWQ9X3hjbGljayZidXNpbmVzcz0iICsKICBQQVlQQUxfTUVSQ0hBTlRfSUQgKwogICImaXRlbV9uYW1lPSIgKwogIGVuY29kZVVSSUNvbXBvbmVudCgiTGluZSBCb2FyZCBTdXBwb3J0ZXIgQmFkZ2UiKSArCiAgIiZhbW91bnQ9MS4wMCZjdXJyZW5jeV9jb2RlPVVTRCI7CmNvbnN0IFBBWVBBTF9TUE9OU09SX1VSTCA9CiAgImh0dHBzOi8vd3d3LnBheXBhbC5jb20vY2dpLWJpbi93ZWJzY3I/Y21kPV94Y2xpY2smYnVzaW5lc3M9IiArCiAgUEFZUEFMX01FUkNIQU5UX0lEICsKICAiJml0ZW1fbmFtZT0iICsKICBlbmNvZGVVUklDb21wb25lbnQoIkxpbmUgQm9hcmQgU3BvbnNvcnNoaXAiKSArCiAgIiZjdXJyZW5jeV9jb2RlPVVTRCI7CgpmdW5jdGlvbiBlc2NhcGVIdG1sKHRleHQpIHsKICByZXR1cm4gU3RyaW5nKHRleHQpCiAgICAucmVwbGFjZSgvJi9nLCAiJmFtcDsiKQogICAgLnJlcGxhY2UoLzwvZywgIiZsdDsiKQogICAgLnJlcGxhY2UoLz4vZywgIiZndDsiKQogICAgLnJlcGxhY2UoLyIvZywgIiZxdW90OyIpOwp9CgovKiBCb2FyZCBzZWFyY2g6IG9uZSBib3ggZmlsdGVycyB0aGUgbGl2ZSB3YWl0cyBhbmQgdGhlIGZpZWxkCiAgIG5vdGVzIGJ5IHN0b3JlIG5hbWUgb3IgdG93biwgYXMgdGhlIHZpc2l0b3IgdHlwZXMuIEFuIGVtcHR5CiAgIHF1ZXJ5IHNob3dzIGV2ZXJ5dGhpbmcsIGV4YWN0bHkgYXMgYmVmb3JlLiAqLwpsZXQgc2VhcmNoUXVlcnkgPSAiIjsKCmZ1bmN0aW9uIG1hdGNoZXNTZWFyY2goaXRlbSkgewogIGlmICghc2VhcmNoUXVlcnkpIHJldHVybiB0cnVlOwogIGNvbnN0IGhheXN0YWNrID0gKFN0cmluZyhpdGVtLnN0b3JlIHx8ICIiKSArICIgIiArIFN0cmluZyhpdGVtLmNpdHkgfHwgIiIpKS50b0xvd2VyQ2FzZSgpOwogIHJldHVybiBoYXlzdGFjay5pbmNsdWRlcyhzZWFyY2hRdWVyeSk7Cn0KCmZ1bmN0aW9uIGFnZVRleHQocmVwb3J0ZWRBdCkgewogIGNvbnN0IG1pbnMgPSBNYXRoLm1heCgwLCBNYXRoLnJvdW5kKChEYXRlLm5vdygpIC0gcmVwb3J0ZWRBdCkgLyA2MDAwMCkpOwogIGlmIChtaW5zIDwgMSkgcmV0dXJuICJqdXN0IG5vdyI7CiAgaWYgKG1pbnMgPT09IDEpIHJldHVybiAiMSBtaW51dGUgYWdvIjsKICByZXR1cm4gbWlucyArICIgbWludXRlcyBhZ28iOwp9Cgphc3luYyBmdW5jdGlvbiByZW5kZXJCb2FyZCgpIHsKICBjb25zdCBsaXN0ID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImJvYXJkLWxpc3QiKTsKICBjb25zdCBlbXB0eSA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJib2FyZC1lbXB0eSIpOwogIGNvbnN0IHNlYXJjaEVtcHR5ID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoInNlYXJjaC1lbXB0eSIpOwogIGNvbnN0IG5vdyA9IERhdGUubm93KCk7CiAgY29uc3QgZnJlc2ggPSAoYXdhaXQgTGluZUJvYXJkRGF0YS5saXN0UmVwb3J0cygpKQogICAgLmZpbHRlcigocikgPT4gbm93IC0gci5yZXBvcnRlZEF0IDwgUkVQT1JUX1RUTF9NUykKICAgIC5zb3J0KChhLCBiKSA9PiBhLm1pbnV0ZXMgLSBiLm1pbnV0ZXMgfHwgYi5yZXBvcnRlZEF0IC0gYS5yZXBvcnRlZEF0KTsKICBjb25zdCByZXBvcnRzID0gZnJlc2guZmlsdGVyKG1hdGNoZXNTZWFyY2gpOwoKICBsaXN0LmlubmVySFRNTCA9ICIiOwogIGVtcHR5LmhpZGRlbiA9IGZyZXNoLmxlbmd0aCA+IDAgfHwgc2VhcmNoUXVlcnkubGVuZ3RoID4gMDsKICBpZiAoc2VhcmNoUXVlcnkgJiYgZnJlc2gubGVuZ3RoID4gMCAmJiByZXBvcnRzLmxlbmd0aCA9PT0gMCkgewogICAgc2VhcmNoRW1wdHkudGV4dENvbnRlbnQgPQogICAgICAiTm8gcmVwb3J0cyBmb3IgdGhhdCBzdG9yZSBvciB0b3duIHlldC4gQmUgdGhlIGZpcnN0IHRvIHJlcG9ydCB0aGUgbGluZSB5b3UgYXJlIGluLiI7CiAgICBzZWFyY2hFbXB0eS5oaWRkZW4gPSBmYWxzZTsKICB9IGVsc2UgaWYgKHNlYXJjaFF1ZXJ5ICYmIGZyZXNoLmxlbmd0aCA9PT0gMCkgewogICAgc2VhcmNoRW1wdHkudGV4dENvbnRlbnQgPQogICAgICAiTm8gbGl2ZSByZXBvcnRzIHJpZ2h0IG5vdywgYW5kIG5vdGhpbmcgbWF0Y2hlcyB0aGF0IHNlYXJjaCB5ZXQuIEJlIHRoZSBmaXJzdCB0byByZXBvcnQgdGhlIGxpbmUgeW91IGFyZSBpbi4iOwogICAgc2VhcmNoRW1wdHkuaGlkZGVuID0gZmFsc2U7CiAgfSBlbHNlIHsKICAgIHNlYXJjaEVtcHR5LmhpZGRlbiA9IHRydWU7CiAgfQogIGZvciAoY29uc3QgciBvZiByZXBvcnRzKSB7CiAgICBjb25zdCByb3cgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCJkaXYiKTsKICAgIHJvdy5jbGFzc05hbWUgPSAicmVwb3J0LXJvdyI7CiAgICByb3cuaW5uZXJIVE1MID0KICAgICAgJzxkaXY+PGRpdiBjbGFzcz0icmVwb3J0LW1haW4iPicgKwogICAgICBlc2NhcGVIdG1sKHIuc3RvcmUpICsgIiAmbWlkZG90OyAiICsgZXNjYXBlSHRtbChyLmNpdHkpICsKICAgICAgJzwvZGl2PjxkaXYgY2xhc3M9InJlcG9ydC1hZ2UiPicgKwogICAgICBlc2NhcGVIdG1sKHIua2luZCkgKyAiIGxpbmUgJm1pZGRvdDsgcmVwb3J0ZWQgIiArIGFnZVRleHQoci5yZXBvcnRlZEF0KSArCiAgICAgICI8L2Rpdj48L2Rpdj4iICsKICAgICAgJzxkaXYgY2xhc3M9InJlcG9ydC13YWl0Ij4nICsgTnVtYmVyKHIubWludXRlcykgKyAiIG1pbjwvZGl2PiI7CiAgICBsaXN0LmFwcGVuZENoaWxkKHJvdyk7CiAgfQp9Cgphc3luYyBmdW5jdGlvbiByZW5kZXJGaWVsZE5vdGVzKCkgewogIGNvbnN0IGxpc3QgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiZmllbGQtbm90ZXMtbGlzdCIpOwogIGNvbnN0IGVtcHR5ID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImZpZWxkLW5vdGVzLWVtcHR5Iik7CiAgY29uc3QgYWxsTm90ZXMgPSBhd2FpdCBMaW5lQm9hcmREYXRhLmxpc3RGaWVsZE5vdGVzKCk7CiAgY29uc3Qgbm90ZXMgPSBhbGxOb3Rlcy5maWx0ZXIobWF0Y2hlc1NlYXJjaCk7CiAgbGlzdC5pbm5lckhUTUwgPSAiIjsKICBlbXB0eS5oaWRkZW4gPSBub3Rlcy5sZW5ndGggPiAwOwogIGVtcHR5LnRleHRDb250ZW50ID0KICAgIGFsbE5vdGVzLmxlbmd0aCA+IDAgJiYgbm90ZXMubGVuZ3RoID09PSAwCiAgICAgID8gIk5vIGZpZWxkIG5vdGVzIG1hdGNoIHlvdXIgc2VhcmNoLiIKICAgICAgOiAiTm8gZmllbGQgbm90ZXMgcmlnaHQgbm93LiI7CiAgZm9yIChjb25zdCBuIG9mIG5vdGVzKSB7CiAgICBjb25zdCByb3cgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCJkaXYiKTsKICAgIHJvdy5jbGFzc05hbWUgPSAicmVwb3J0LXJvdyI7CiAgICBsZXQgaHRtbCA9CiAgICAgICc8ZGl2PjxkaXYgY2xhc3M9InJlcG9ydC1tYWluIj4nICsKICAgICAgZXNjYXBlSHRtbChuLnN0b3JlKSArICIgJm1pZGRvdDsgIiArIGVzY2FwZUh0bWwobi5jaXR5KSArCiAgICAgICc8L2Rpdj48ZGl2IGNsYXNzPSJyZXBvcnQtYWdlIj4nICsKICAgICAgIkZpZWxkIG5vdGUgJm1pZGRvdDsgIiArIGFnZVRleHQobi5ub3RlZEF0KSArCiAgICAgICI8L2Rpdj4iOwogICAgaWYgKG4ubm90ZSkgewogICAgICBodG1sICs9ICc8ZGl2IGNsYXNzPSJmaWVsZC1ub3RlLXRleHQiPicgKyBlc2NhcGVIdG1sKG4ubm90ZSkgKyAiPC9kaXY+IjsKICAgIH0KICAgIGh0bWwgKz0gIjwvZGl2PiI7CiAgICBpZiAobi5taW51dGVzICE9PSBudWxsICYmIG4ubWludXRlcyAhPT0gdW5kZWZpbmVkKSB7CiAgICAgIGh0bWwgKz0gJzxkaXYgY2xhc3M9InJlcG9ydC13YWl0Ij4nICsgTnVtYmVyKG4ubWludXRlcykgKyAiIG1pbjwvZGl2PiI7CiAgICB9CiAgICByb3cuaW5uZXJIVE1MID0gaHRtbDsKICAgIGxpc3QuYXBwZW5kQ2hpbGQocm93KTsKICB9Cn0KCmFzeW5jIGZ1bmN0aW9uIHJlbmRlclN1cHBvcnRlcnMoKSB7CiAgY29uc3Qgd2FsbCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJzdXBwb3J0ZXItd2FsbCIpOwogIGNvbnN0IGVtcHR5ID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoInN1cHBvcnRlci1lbXB0eSIpOwogIGNvbnN0IGNsYWltcyA9IGF3YWl0IExpbmVCb2FyZERhdGEubGlzdEJhZGdlQ2xhaW1zKCk7CiAgd2FsbC5pbm5lckhUTUwgPSAiIjsKICBlbXB0eS5zdHlsZS5kaXNwbGF5ID0gY2xhaW1zLmxlbmd0aCA/ICJub25lIiA6ICIiOwogIGZvciAoY29uc3QgYyBvZiBjbGFpbXMpIHsKICAgIGNvbnN0IGxpID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgibGkiKTsKICAgIGxpLnRleHRDb250ZW50ID0gYy5uYW1lICsgIiAoU3VwcG9ydGVyKSI7CiAgICB3YWxsLmFwcGVuZENoaWxkKGxpKTsKICB9Cn0KCmFzeW5jIGZ1bmN0aW9uIHJlbmRlclNwb25zb3JzKCkgewogIGNvbnN0IGxpc3RFbCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJzcG9uc29yLWxpc3QiKTsKICBjb25zdCBlbXB0eSA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJzcG9uc29yLWVtcHR5Iik7CiAgY29uc3Qgc3BvbnNvcnMgPSBhd2FpdCBMaW5lQm9hcmREYXRhLmxpc3RTcG9uc29ycygpOwogIGxpc3RFbC5pbm5lckhUTUwgPSAiIjsKICBlbXB0eS5zdHlsZS5kaXNwbGF5ID0gc3BvbnNvcnMubGVuZ3RoID8gIm5vbmUiIDogIiI7CiAgZm9yIChjb25zdCBzIG9mIHNwb25zb3JzKSB7CiAgICBjb25zdCBsaSA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoImxpIik7CiAgICBpZiAocy51cmwpIHsKICAgICAgbGkuaW5uZXJIVE1MID0KICAgICAgICAnPGEgaHJlZj0iJyArIGVzY2FwZUh0bWwocy51cmwpICsgJyIgcmVsPSJub29wZW5lciI+JyArCiAgICAgICAgZXNjYXBlSHRtbChzLm5hbWUpICsgIjwvYT4gKCIgKyBlc2NhcGVIdG1sKHMudGllcikgKyAiKSI7CiAgICB9IGVsc2UgewogICAgICBsaS50ZXh0Q29udGVudCA9IHMubmFtZSArICIgKCIgKyBzLnRpZXIgKyAiKSI7CiAgICB9CiAgICBsaXN0RWwuYXBwZW5kQ2hpbGQobGkpOwogIH0KfQoKLyogUm91dGUgcGlja2VyIHNoYXJlZCBieSB0aGUgYmFkZ2UgYW5kIHNwb25zb3IgZm9ybXMuICovCmZ1bmN0aW9uIHdpcmVSb3V0ZShwcmVmaXgsIHN0YXRlLCBwYXlwYWxEZXRhaWwpIHsKICBjb25zdCBjYXNoQnRuID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQocHJlZml4ICsgIi1yb3V0ZS1jYXNoYXBwIik7CiAgY29uc3QgcGF5QnRuID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQocHJlZml4ICsgIi1yb3V0ZS1wYXlwYWwiKTsKICBjb25zdCBkZXRhaWwgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZChwcmVmaXggKyAiLXJvdXRlLWRldGFpbCIpOwogIGZ1bmN0aW9uIHBpY2socm91dGUpIHsKICAgIHN0YXRlLnJvdXRlID0gcm91dGU7CiAgICBjYXNoQnRuLmNsYXNzTGlzdC50b2dnbGUoInNlbGVjdGVkIiwgcm91dGUgPT09ICJDYXNoIEFwcCIpOwogICAgcGF5QnRuLmNsYXNzTGlzdC50b2dnbGUoInNlbGVjdGVkIiwgcm91dGUgPT09ICJQYXlQYWwiKTsKICAgIGRldGFpbC50ZXh0Q29udGVudCA9CiAgICAgIHJvdXRlID09PSAiQ2FzaCBBcHAiCiAgICAgICAgPyAiU2VuZCB0byBDYXNoIEFwcCBjYXNodGFnICIgKyBDQVNIVEFHICsgIiBhZnRlciB3ZSBjb25maXJtIHlvdXIgY2xhaW0uIgogICAgICAgIDogcGF5cGFsRGV0YWlsOwogIH0KICBjYXNoQnRuLmFkZEV2ZW50TGlzdGVuZXIoImNsaWNrIiwgKCkgPT4gcGljaygiQ2FzaCBBcHAiKSk7CiAgcGF5QnRuLmFkZEV2ZW50TGlzdGVuZXIoImNsaWNrIiwgKCkgPT4gcGljaygiUGF5UGFsIikpOwp9Cgpkb2N1bWVudC5hZGRFdmVudExpc3RlbmVyKCJET01Db250ZW50TG9hZGVkIiwgKCkgPT4gewogIHJlbmRlckJvYXJkKCk7CiAgcmVuZGVyRmllbGROb3RlcygpOwogIHJlbmRlclN1cHBvcnRlcnMoKTsKICByZW5kZXJTcG9uc29ycygpOwogIHNldEludGVydmFsKHJlbmRlckJvYXJkLCA2MDAwMCk7CiAgc2V0SW50ZXJ2YWwocmVuZGVyRmllbGROb3RlcywgNjAwMDApOwoKICBjb25zdCBzZWFyY2hJbnB1dCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJib2FyZC1zZWFyY2giKTsKICBjb25zdCBzZWFyY2hDbGVhciA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJib2FyZC1zZWFyY2gtY2xlYXIiKTsKICBzZWFyY2hJbnB1dC5hZGRFdmVudExpc3RlbmVyKCJpbnB1dCIsICgpID0+IHsKICAgIHNlYXJjaFF1ZXJ5ID0gc2VhcmNoSW5wdXQudmFsdWUudHJpbSgpLnRvTG93ZXJDYXNlKCk7CiAgICBzZWFyY2hDbGVhci5oaWRkZW4gPSBzZWFyY2hRdWVyeS5sZW5ndGggPT09IDA7CiAgICByZW5kZXJCb2FyZCgpOwogICAgcmVuZGVyRmllbGROb3RlcygpOwogIH0pOwogIHNlYXJjaENsZWFyLmFkZEV2ZW50TGlzdGVuZXIoImNsaWNrIiwgKCkgPT4gewogICAgc2VhcmNoSW5wdXQudmFsdWUgPSAiIjsKICAgIHNlYXJjaFF1ZXJ5ID0gIiI7CiAgICBzZWFyY2hDbGVhci5oaWRkZW4gPSB0cnVlOwogICAgcmVuZGVyQm9hcmQoKTsKICAgIHJlbmRlckZpZWxkTm90ZXMoKTsKICAgIHNlYXJjaElucHV0LmZvY3VzKCk7CiAgfSk7CgogIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJyZXBvcnQtZm9ybSIpLmFkZEV2ZW50TGlzdGVuZXIoInN1Ym1pdCIsIGFzeW5jIChlKSA9PiB7CiAgICBlLnByZXZlbnREZWZhdWx0KCk7CiAgICBjb25zdCByZXBvcnQgPSB7CiAgICAgIHN0b3JlOiBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgicmVwb3J0LXN0b3JlIikudmFsdWUudHJpbSgpLAogICAgICBjaXR5OiBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgicmVwb3J0LWNpdHkiKS52YWx1ZS50cmltKCksCiAgICAgIG1pbnV0ZXM6IE51bWJlcihkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgicmVwb3J0LW1pbnV0ZXMiKS52YWx1ZSksCiAgICAgIGtpbmQ6IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJyZXBvcnQta2luZCIpLnZhbHVlLAogICAgfTsKICAgIGlmICghcmVwb3J0LnN0b3JlIHx8ICFyZXBvcnQuY2l0eSB8fCBOdW1iZXIuaXNOYU4ocmVwb3J0Lm1pbnV0ZXMpKSByZXR1cm47CiAgICBhd2FpdCBMaW5lQm9hcmREYXRhLmFkZFJlcG9ydChyZXBvcnQpOwogICAgZS50YXJnZXQucmVzZXQoKTsKICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJyZXBvcnQtbXNnIikudGV4dENvbnRlbnQgPQogICAgICAiUG9zdGVkLiBZb3VyIHJlcG9ydCBpcyBvbiB0aGUgYm9hcmQgYW5kIGZhZGVzIGFmdGVyIDkwIG1pbnV0ZXMuIjsKICAgIHJlbmRlckJvYXJkKCk7CiAgfSk7CgogIGNvbnN0IGJhZGdlU3RhdGUgPSB7IHJvdXRlOiBudWxsIH07CiAgd2lyZVJvdXRlKCJiYWRnZSIsIGJhZGdlU3RhdGUsICJBZnRlciB5b3UgY2xhaW0sIGEgYnV0dG9uIGhlcmUgdGFrZXMgeW91IHN0cmFpZ2h0IHRvIFBheVBhbCB0byBzZW5kIHlvdXIgZG9sbGFyLiIpOwogIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJiYWRnZS1mb3JtIikuYWRkRXZlbnRMaXN0ZW5lcigic3VibWl0IiwgYXN5bmMgKGUpID0+IHsKICAgIGUucHJldmVudERlZmF1bHQoKTsKICAgIGNvbnN0IG1zZyA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJiYWRnZS1tc2ciKTsKICAgIGlmICghYmFkZ2VTdGF0ZS5yb3V0ZSkgewogICAgICBtc2cudGV4dENvbnRlbnQgPSAiUGljayBDYXNoIEFwcCBvciBQYXlQYWwgZmlyc3QsIHRoZW4gY2xhaW0uIjsKICAgICAgcmV0dXJuOwogICAgfQogICAgYXdhaXQgTGluZUJvYXJkRGF0YS5hZGRCYWRnZUNsYWltKHsKICAgICAgbmFtZTogZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImJhZGdlLW5hbWUiKS52YWx1ZS50cmltKCksCiAgICAgIGNvbnRhY3Q6IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJiYWRnZS1jb250YWN0IikudmFsdWUudHJpbSgpLAogICAgICByb3V0ZTogYmFkZ2VTdGF0ZS5yb3V0ZSwKICAgIH0pOwogICAgZS50YXJnZXQucmVzZXQoKTsKICAgIGlmIChiYWRnZVN0YXRlLnJvdXRlID09PSAiQ2FzaCBBcHAiKSB7CiAgICAgIG1zZy50ZXh0Q29udGVudCA9CiAgICAgICAgIkNsYWltIHJlY29yZGVkLiBTZW5kIHlvdXIgZG9sbGFyIHRvICIgKyBDQVNIVEFHICsgIiBvbiBDYXNoIEFwcCBhbmQgd2Ugd2lsbCBtYXRjaCBpdCB0byB5b3VyIGJhZGdlIG5hbWUuIjsKICAgIH0gZWxzZSB7CiAgICAgIG1zZy5pbm5lckhUTUwgPQogICAgICAgICJDbGFpbSByZWNvcmRlZC4gTm93IHNlbmQgeW91ciBkb2xsYXIgb24gUGF5UGFsOiAiICsKICAgICAgICAnPGEgY2xhc3M9ImJ0biBwcmltYXJ5IiBocmVmPSInICsgUEFZUEFMX0JBREdFX1VSTCArICciIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIj5TZW5kICQxIHdpdGggUGF5UGFsPC9hPicgKwogICAgICAgICIgV2UgbWF0Y2ggdGhlIHBheW1lbnQgdG8geW91ciBiYWRnZSBuYW1lLiI7CiAgICB9CiAgICByZW5kZXJTdXBwb3J0ZXJzKCk7CiAgfSk7CgogIGNvbnN0IHNwb25zb3JTdGF0ZSA9IHsgcm91dGU6IG51bGwsIHRpZXI6IG51bGwgfTsKICB3aXJlUm91dGUoInNwb25zb3IiLCBzcG9uc29yU3RhdGUsICJBZnRlciB5b3Ugc2VuZCwgYSBidXR0b24gaGVyZSB0YWtlcyB5b3Ugc3RyYWlnaHQgdG8gUGF5UGFsLiBFbnRlciB0aGUgdGllciBwcmljZSB3ZSBjb25maXJtIHdpdGggeW91LiIpOwogIGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3JBbGwoIi50aWVyIikuZm9yRWFjaCgoYnRuKSA9PiB7CiAgICBidG4uYWRkRXZlbnRMaXN0ZW5lcigiY2xpY2siLCAoKSA9PiB7CiAgICAgIGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3JBbGwoIi50aWVyIikuZm9yRWFjaCgoYikgPT4gYi5jbGFzc0xpc3QucmVtb3ZlKCJzZWxlY3RlZCIpKTsKICAgICAgYnRuLmNsYXNzTGlzdC5hZGQoInNlbGVjdGVkIik7CiAgICAgIHNwb25zb3JTdGF0ZS50aWVyID0gYnRuLmRhdGFzZXQudGllcjsKICAgICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoInNwb25zb3ItdGllci1uYW1lIikudGV4dENvbnRlbnQgPSBzcG9uc29yU3RhdGUudGllcjsKICAgICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoInNwb25zb3ItZm9ybSIpLmhpZGRlbiA9IGZhbHNlOwogICAgfSk7CiAgfSk7CiAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoInNwb25zb3ItZm9ybSIpLmFkZEV2ZW50TGlzdGVuZXIoInN1Ym1pdCIsIGFzeW5jIChlKSA9PiB7CiAgICBlLnByZXZlbnREZWZhdWx0KCk7CiAgICBjb25zdCBtc2cgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgic3BvbnNvci1tc2ciKTsKICAgIGlmICghc3BvbnNvclN0YXRlLnRpZXIpIHsKICAgICAgbXNnLnRleHRDb250ZW50ID0gIlBpY2sgYSB0aWVyIGFib3ZlIGZpcnN0LiI7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGlmICghc3BvbnNvclN0YXRlLnJvdXRlKSB7CiAgICAgIG1zZy50ZXh0Q29udGVudCA9ICJQaWNrIENhc2ggQXBwIG9yIFBheVBhbCBmaXJzdCwgdGhlbiBzZW5kLiI7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGF3YWl0IExpbmVCb2FyZERhdGEuYWRkU3BvbnNvcklucXVpcnkoewogICAgICB0aWVyOiBzcG9uc29yU3RhdGUudGllciwKICAgICAgb3JnOiBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgic3BvbnNvci1vcmciKS52YWx1ZS50cmltKCksCiAgICAgIG5hbWU6IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJzcG9uc29yLW5hbWUiKS52YWx1ZS50cmltKCksCiAgICAgIGNvbnRhY3Q6IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJzcG9uc29yLWNvbnRhY3QiKS52YWx1ZS50cmltKCksCiAgICAgIHJvdXRlOiBzcG9uc29yU3RhdGUucm91dGUsCiAgICB9KTsKICAgIGUudGFyZ2V0LnJlc2V0KCk7CiAgICBpZiAoc3BvbnNvclN0YXRlLnJvdXRlID09PSAiUGF5UGFsIikgewogICAgICBtc2cuaW5uZXJIVE1MID0KICAgICAgICAiSW5xdWlyeSBzZW50IGZvciAiICsgZXNjYXBlSHRtbChzcG9uc29yU3RhdGUudGllcikgKyAiLiBXZSBjb25maXJtIHlvdXIgdGllciBwcmljZSB3aXRoIHlvdSBmaXJzdCwgYW5kIHdoZW4geW91IGFyZSByZWFkeSB5b3UgcGF5IHN0cmFpZ2h0IHRocm91Z2ggUGF5UGFsOiAiICsKICAgICAgICAnPGEgY2xhc3M9ImJ0biBwcmltYXJ5IiBocmVmPSInICsgUEFZUEFMX1NQT05TT1JfVVJMICsgJyIgdGFyZ2V0PSJfYmxhbmsiIHJlbD0ibm9vcGVuZXIiPlBheSB3aXRoIFBheVBhbDwvYT4nOwogICAgfSBlbHNlIHsKICAgICAgbXNnLnRleHRDb250ZW50ID0KICAgICAgICAiSW5xdWlyeSBzZW50IGZvciAiICsgc3BvbnNvclN0YXRlLnRpZXIgKyAiLiBXZSBmb2xsb3cgdXAgd2l0aCBwYXltZW50IGRldGFpbHM7IG5vdGhpbmcgaXMgY2hhcmdlZCBvbiB0aGlzIHBhZ2UuIjsKICAgIH0KICB9KTsKfSk7Cg==
+/* The Line Board: front end logic.
+   All storage goes through LineBoardData in data-adapter.js.
+   Nothing in this file touches localStorage directly. */
+
+const REPORT_TTL_MS = 90 * 60 * 1000; // reports fade after 90 minutes
+const CASHTAG = "$Shakespearjr";
+const PAYPAL_MERCHANT_ID = "8CJW2LF4GEW74";
+const PAYPAL_BADGE_URL =
+  "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=" +
+  PAYPAL_MERCHANT_ID +
+  "&item_name=" +
+  encodeURIComponent("Line Board Supporter Badge") +
+  "&amount=1.00&currency_code=USD";
+const PAYPAL_SPONSOR_URL =
+  "https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=" +
+  PAYPAL_MERCHANT_ID +
+  "&item_name=" +
+  encodeURIComponent("Line Board Sponsorship") +
+  "&currency_code=USD";
+
+function escapeHtml(text) {
+  return String(text)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+/* Board search: one box filters the live waits and the field
+   notes by store name or town, as the visitor types. An empty
+   query shows everything, exactly as before. */
+let searchQuery = "";
+
+function matchesSearch(item) {
+  if (!searchQuery) return true;
+  const haystack = (String(item.store || "") + " " + String(item.city || "")).toLowerCase();
+  return haystack.includes(searchQuery);
+}
+
+function ageText(reportedAt) {
+  const mins = Math.max(0, Math.round((Date.now() - reportedAt) / 60000));
+  if (mins < 1) return "just now";
+  if (mins === 1) return "1 minute ago";
+  return mins + " minutes ago";
+}
+
+async function renderBoard() {
+  const list = document.getElementById("board-list");
+  const empty = document.getElementById("board-empty");
+  const searchEmpty = document.getElementById("search-empty");
+  const now = Date.now();
+  const fresh = (await LineBoardData.listReports())
+    .filter((r) => now - r.reportedAt < REPORT_TTL_MS)
+    .sort((a, b) => a.minutes - b.minutes || b.reportedAt - a.reportedAt);
+  const reports = fresh.filter(matchesSearch);
+
+  list.innerHTML = "";
+  empty.hidden = fresh.length > 0 || searchQuery.length > 0;
+  if (searchQuery && fresh.length > 0 && reports.length === 0) {
+    searchEmpty.textContent =
+      "No reports for that store or town yet. Be the first to report the line you are in.";
+    searchEmpty.hidden = false;
+  } else if (searchQuery && fresh.length === 0) {
+    searchEmpty.textContent =
+      "No live reports right now, and nothing matches that search yet. Be the first to report the line you are in.";
+    searchEmpty.hidden = false;
+  } else {
+    searchEmpty.hidden = true;
+  }
+  for (const r of reports) {
+    const row = document.createElement("div");
+    row.className = "report-row";
+    row.innerHTML =
+      '<div><div class="report-main">' +
+      escapeHtml(r.store) + " &middot; " + escapeHtml(r.city) +
+      '</div><div class="report-age">' +
+      escapeHtml(r.kind) + " line &middot; reported " + ageText(r.reportedAt) +
+      "</div></div>" +
+      '<div class="report-wait">' + Number(r.minutes) + " min</div>";
+    list.appendChild(row);
+  }
+}
+
+async function renderFieldNotes() {
+  const list = document.getElementById("field-notes-list");
+  const empty = document.getElementById("field-notes-empty");
+  const allNotes = await LineBoardData.listFieldNotes();
+  const notes = allNotes.filter(matchesSearch);
+  list.innerHTML = "";
+  empty.hidden = notes.length > 0;
+  empty.textContent =
+    allNotes.length > 0 && notes.length === 0
+      ? "No field notes match your search."
+      : "No field notes right now.";
+  for (const n of notes) {
+    const row = document.createElement("div");
+    row.className = "report-row";
+    let html =
+      '<div><div class="report-main">' +
+      escapeHtml(n.store) + " &middot; " + escapeHtml(n.city) +
+      '</div><div class="report-age">' +
+      "Field note &middot; " + ageText(n.notedAt) +
+      "</div>";
+    if (n.note) {
+      html += '<div class="field-note-text">' + escapeHtml(n.note) + "</div>";
+    }
+    html += "</div>";
+    if (n.minutes !== null && n.minutes !== undefined) {
+      html += '<div class="report-wait">' + Number(n.minutes) + " min</div>";
+    }
+    row.innerHTML = html;
+    list.appendChild(row);
+  }
+}
+
+async function renderSupporters() {
+  const wall = document.getElementById("supporter-wall");
+  const empty = document.getElementById("supporter-empty");
+  const claims = await LineBoardData.listBadgeClaims();
+  wall.innerHTML = "";
+  empty.style.display = claims.length ? "none" : "";
+  for (const c of claims) {
+    const li = document.createElement("li");
+    li.textContent = c.name + " (Supporter)";
+    wall.appendChild(li);
+  }
+}
+
+async function renderSponsors() {
+  const listEl = document.getElementById("sponsor-list");
+  const empty = document.getElementById("sponsor-empty");
+  const sponsors = await LineBoardData.listSponsors();
+  listEl.innerHTML = "";
+  empty.style.display = sponsors.length ? "none" : "";
+  for (const s of sponsors) {
+    const li = document.createElement("li");
+    if (s.url) {
+      li.innerHTML =
+        '<a href="' + escapeHtml(s.url) + '" rel="noopener">' +
+        escapeHtml(s.name) + "</a> (" + escapeHtml(s.tier) + ")";
+    } else {
+      li.textContent = s.name + " (" + s.tier + ")";
+    }
+    listEl.appendChild(li);
+  }
+}
+
+/* Route picker shared by the badge and sponsor forms. */
+function wireRoute(prefix, state, paypalDetail) {
+  const cashBtn = document.getElementById(prefix + "-route-cashapp");
+  const payBtn = document.getElementById(prefix + "-route-paypal");
+  const detail = document.getElementById(prefix + "-route-detail");
+  function pick(route) {
+    state.route = route;
+    cashBtn.classList.toggle("selected", route === "Cash App");
+    payBtn.classList.toggle("selected", route === "PayPal");
+    detail.textContent =
+      route === "Cash App"
+        ? "Send to Cash App cashtag " + CASHTAG + " after we confirm your claim."
+        : paypalDetail;
+  }
+  cashBtn.addEventListener("click", () => pick("Cash App"));
+  payBtn.addEventListener("click", () => pick("PayPal"));
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  renderBoard();
+  renderFieldNotes();
+  renderSupporters();
+  renderSponsors();
+  setInterval(renderBoard, 60000);
+  setInterval(renderFieldNotes, 60000);
+
+  const searchInput = document.getElementById("board-search");
+  const searchClear = document.getElementById("board-search-clear");
+  searchInput.addEventListener("input", () => {
+    searchQuery = searchInput.value.trim().toLowerCase();
+    searchClear.hidden = searchQuery.length === 0;
+    renderBoard();
+    renderFieldNotes();
+  });
+  searchClear.addEventListener("click", () => {
+    searchInput.value = "";
+    searchQuery = "";
+    searchClear.hidden = true;
+    renderBoard();
+    renderFieldNotes();
+    searchInput.focus();
+  });
+
+  document.getElementById("report-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const report = {
+      store: document.getElementById("report-store").value.trim(),
+      city: document.getElementById("report-city").value.trim(),
+      minutes: Number(document.getElementById("report-minutes").value),
+      kind: document.getElementById("report-kind").value,
+    };
+    if (!report.store || !report.city || Number.isNaN(report.minutes)) return;
+    await LineBoardData.addReport(report);
+    e.target.reset();
+    document.getElementById("report-msg").textContent =
+      "Posted. Your report is on the board and fades after 90 minutes.";
+    renderBoard();
+  });
+
+  const badgeState = { route: null };
+  wireRoute("badge", badgeState, "After you claim, a button here takes you straight to PayPal to send your dollar.");
+  document.getElementById("badge-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const msg = document.getElementById("badge-msg");
+    if (!badgeState.route) {
+      msg.textContent = "Pick Cash App or PayPal first, then claim.";
+      return;
+    }
+    await LineBoardData.addBadgeClaim({
+      name: document.getElementById("badge-name").value.trim(),
+      contact: document.getElementById("badge-contact").value.trim(),
+      route: badgeState.route,
+    });
+    e.target.reset();
+    if (badgeState.route === "Cash App") {
+      msg.textContent =
+        "Claim recorded. Send your dollar to " + CASHTAG + " on Cash App and we will match it to your badge name.";
+    } else {
+      msg.innerHTML =
+        "Claim recorded. Now send your dollar on PayPal: " +
+        '<a class="btn primary" href="' + PAYPAL_BADGE_URL + '" target="_blank" rel="noopener">Send $1 with PayPal</a>' +
+        " We match the payment to your badge name.";
+    }
+    renderSupporters();
+  });
+
+  const sponsorState = { route: null, tier: null };
+  wireRoute("sponsor", sponsorState, "After you send, a button here takes you straight to PayPal. Enter the tier price we confirm with you.");
+  document.querySelectorAll(".tier").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tier").forEach((b) => b.classList.remove("selected"));
+      btn.classList.add("selected");
+      sponsorState.tier = btn.dataset.tier;
+      document.getElementById("sponsor-tier-name").textContent = sponsorState.tier;
+      document.getElementById("sponsor-form").hidden = false;
+    });
+  });
+  document.getElementById("sponsor-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const msg = document.getElementById("sponsor-msg");
+    if (!sponsorState.tier) {
+      msg.textContent = "Pick a tier above first.";
+      return;
+    }
+    if (!sponsorState.route) {
+      msg.textContent = "Pick Cash App or PayPal first, then send.";
+      return;
+    }
+    await LineBoardData.addSponsorInquiry({
+      tier: sponsorState.tier,
+      org: document.getElementById("sponsor-org").value.trim(),
+      name: document.getElementById("sponsor-name").value.trim(),
+      contact: document.getElementById("sponsor-contact").value.trim(),
+      route: sponsorState.route,
+    });
+    e.target.reset();
+    if (sponsorState.route === "PayPal") {
+      msg.innerHTML =
+        "Inquiry sent for " + escapeHtml(sponsorState.tier) + ". We confirm your tier price with you first, and when you are ready you pay straight through PayPal: " +
+        '<a class="btn primary" href="' + PAYPAL_SPONSOR_URL + '" target="_blank" rel="noopener">Pay with PayPal</a>';
+    } else {
+      msg.textContent =
+        "Inquiry sent for " + sponsorState.tier + ". We follow up with payment details; nothing is charged on this page.";
+    }
+  });
+});
