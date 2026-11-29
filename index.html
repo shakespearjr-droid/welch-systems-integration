@@ -9,10 +9,15 @@
 </head>
 <body>
 
-<header class="site-header">
-  <div class="wrap">
-    <h1>Welch Systems Integration</h1>
-    <p class="tagline">Applied AI for small business operations.</p>
+<header class="site-header hero">
+  <canvas id="rain-canvas" aria-hidden="true"></canvas>
+  <div class="wrap hero-inner">
+    <img class="hero-shield" src="assets/wsi-shield.png" alt="Welch Systems Integration shield logo: a scarlet circuit-style W inside a shield">
+    <div class="hero-text">
+      <h1><span class="wordmark-top">Welch</span> <span class="wordmark-sub">Systems Integration</span></h1>
+      <p class="tagline">Applied AI for small business operations.</p>
+      <p class="cover-tagline">Unique Solutions to Unique Problems</p>
+    </div>
   </div>
 </header>
 
@@ -76,9 +81,64 @@
 
 <footer class="site-footer">
   <div class="wrap">
+    <img class="footer-shield" src="assets/wsi-shield.png" alt="Welch Systems Integration shield logo">
     <p>Welch Systems Integration is the business of William H. Welch Jr., a sole proprietor based in the Lima, Ohio area.</p>
   </div>
 </footer>
 
+<script>
+(function () {
+  // Scarlet digital rain behind the hero only. Slow, faint, drawn on a
+  // canvas behind the content; skipped entirely for reduced motion.
+  var canvas = document.getElementById('rain-canvas');
+  if (!canvas) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var ctx = canvas.getContext('2d');
+  if (!ctx) return;
+  var glyphs = '01<>{}[]#$%&*+=/;:01';
+  var fontSize = 14;
+  var width = 0, height = 0, columns = 0, drops = [];
+  var raf = null, last = 0;
+  function resize() {
+    var rect = canvas.parentElement.getBoundingClientRect();
+    width = Math.max(1, Math.floor(rect.width));
+    height = Math.max(1, Math.floor(rect.height));
+    canvas.width = width;
+    canvas.height = height;
+    columns = Math.max(1, Math.floor(width / fontSize));
+    drops = [];
+    for (var i = 0; i < columns; i++) {
+      drops[i] = Math.floor(Math.random() * (height / fontSize + 1));
+    }
+  }
+  function draw(now) {
+    raf = requestAnimationFrame(draw);
+    if (now - last < 66) return; // about 15 fps: a slow fall
+    last = now;
+    ctx.fillStyle = 'rgba(0, 0, 0, 0.08)';
+    ctx.fillRect(0, 0, width, height);
+    ctx.font = fontSize + 'px monospace';
+    for (var i = 0; i < columns; i++) {
+      var ch = glyphs.charAt(Math.floor(Math.random() * glyphs.length));
+      ctx.fillStyle = Math.random() < 0.06 ? 'rgba(224, 0, 16, 0.55)' : 'rgba(165, 22, 30, 0.35)';
+      ctx.fillText(ch, i * fontSize, drops[i] * fontSize);
+      if (drops[i] * fontSize > height && Math.random() > 0.976) drops[i] = 0;
+      drops[i]++;
+    }
+  }
+  resize();
+  window.addEventListener('resize', resize);
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) {
+      if (raf) cancelAnimationFrame(raf);
+      raf = null;
+    } else if (!raf) {
+      last = 0;
+      raf = requestAnimationFrame(draw);
+    }
+  });
+  raf = requestAnimationFrame(draw);
+})();
+</script>
 </body>
 </html>
