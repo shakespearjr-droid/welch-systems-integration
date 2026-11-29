@@ -4,8 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>StoneLedger | Welch Systems Integration</title>
-<meta name="description" content="StoneLedger. Cemetery record cleanup for small township cemeteries, by Welch Systems Integration in the Lima, Ohio area.">
+<meta name="description" content="StoneLedger. Cemetery record cleanup for small township cemeteries: paper deed books reconciled against the grounds and delivered as a clean, searchable record, a printed binder, and an off-site copy. By Welch Systems Integration in the Lima, Ohio area.">
 <link rel="stylesheet" href="../styles.css">
+<style>
+  .sl-img { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); margin: 14px 0 6px; }
+  .sl-cap { color: var(--muted); font-size: 0.9rem; margin: 0 0 14px; }
+  .sl-steps { counter-reset: step; margin: 14px 0; padding: 0; list-style: none; }
+  .sl-steps li { background: var(--near-black); border: 1px solid var(--line); border-left: 3px solid var(--scarlet); border-radius: 8px; padding: 14px 18px; margin: 0 0 12px; }
+  .sl-steps h3 { margin: 0 0 6px; }
+  .sl-steps p { margin: 0; color: var(--muted); }
+  div.card { display: block; color: var(--white); background: var(--near-black); border: 1px solid var(--line); border-left: 3px solid var(--scarlet); border-radius: 8px; padding: 16px 18px; }
+  div.card h3 { color: var(--white); margin-top: 0; }
+  div.card p { color: var(--muted); margin: 0; }
+</style>
 </head>
 <body>
 
@@ -24,8 +35,67 @@
 
   <section>
     <h2>StoneLedger</h2>
-    <p>Cemetery record cleanup for small township cemeteries. Paper deed books and burial records are turned into a clean, searchable digital record. The township receives the digital record, a printed binder, and an off-site copy kept on a USB drive and through a cloud link.</p>
-    <p>StoneLedger is a records service, done by hand with software tools. It is not a software platform, and it does not connect live to any other system.</p>
+    <p>Cemetery record cleanup for small township cemeteries. StoneLedger takes a township's paper deed books and burial records, checks them against the stones and the map on the ground, and hands back one clean record the township can trust and search.</p>
+    <img class="sl-img" src="../assets/stoneledger-grounds.jpg" alt="A small township cemetery with rows of headstones beside farmland">
+    <p class="sl-cap">A small township cemetery of the kind StoneLedger is built for.</p>
+  </section>
+
+  <section>
+    <h2>The problem it solves</h2>
+    <img class="sl-img" src="../assets/stoneledger-ledger.jpg" alt="An old handwritten cemetery deed book">
+    <p class="sl-cap">The only copy of a cemetery's records often sits in one handwritten book.</p>
+    <p>In many small townships, the cemetery's whole history lives in a single paper deed book, sometimes kept at a fiscal officer's home. One fire, one move, or one change of office can put the only copy at risk. Paper records and the ground also drift apart over a century: stones weather, burials go unmarked, and a name in the book may not match the plot in the ground. Loading that book into a database exactly as it stands preserves every one of those disagreements. StoneLedger exists to find them first.</p>
+  </section>
+
+  <section>
+    <h2>How the work goes</h2>
+    <ol class="sl-steps">
+      <li>
+        <h3>1. Walk the grounds</h3>
+        <p>Every section of the cemetery is walked and logged on site, stone by stone, so the record starts from what is actually there.</p>
+      </li>
+      <li>
+        <h3>2. Transcribe the books</h3>
+        <p>The deed book, burial cards, and maps are transcribed exactly as written into a clean, structured record. Nothing is corrected silently at this stage.</p>
+      </li>
+      <li>
+        <h3>3. Reconcile paper against ground</h3>
+        <p>The transcribed record is checked line by line against the on-site log and the cemetery map. Mismatches, missing stones, and burials with no marker are flagged in a written discrepancy list for the township to see, not buried in the file.</p>
+      </li>
+      <li>
+        <h3>4. Hand over the finished record</h3>
+        <p>The township receives the reconciled record in three forms, listed below, and keeps all of them. The work is a one-time cleanup, priced flat in writing before it starts.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>What the township receives</h2>
+    <img class="sl-img" src="../assets/stoneledger-deliverables.jpg" alt="A printed cemetery records binder, a USB drive, and a searchable record on a laptop">
+    <div class="card-grid">
+      <div class="card">
+        <h3>A clean, searchable digital record</h3>
+        <p>Every burial and plot in one file the township can search by name, plot, or section, and update as new burials are added.</p>
+      </div>
+      <div class="card">
+        <h3>A printed binder</h3>
+        <p>The same record on paper, organized by section, for the township office shelf, because paper still has its place.</p>
+      </div>
+      <div class="card">
+        <h3>An off-site copy</h3>
+        <p>A second copy kept away from the township's own files, on a USB drive and through a cloud link, so no single loss can take the record with it.</p>
+      </div>
+      <div class="card">
+        <h3>The discrepancy list</h3>
+        <p>Every place the paper and the ground disagree, written down plainly, so the trustees know exactly what was found and what remains uncertain.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What StoneLedger is, and is not</h2>
+    <p>StoneLedger is a records service, done by hand with software tools. It is not a software platform, it charges no yearly license or hosting fee, and it does not connect live to any other system. The record belongs to the township, in formats any office can open.</p>
+    <p>The work is done by William H. Welch Jr., a former police officer and former journeyman carpenter, whose trade in both fields was careful documentation: what was seen, where, and in what order, written down so someone else can check it.</p>
     <div class="cta">
       <p>For this service, write to:</p>
       <p><a href="mailto:shakespearjr@gmail.com">shakespearjr@gmail.com</a></p>
