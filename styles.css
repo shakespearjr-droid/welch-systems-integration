@@ -191,3 +191,99 @@ a.board-link:hover {
 @media (prefers-reduced-motion: reduce) {
   #rain-canvas { display: none; }
 }
+
+/* Clickable card grids (services and digital products) and the
+   subpage header used by services/ and products/ pages.
+   Added Nov 28, 2026 for the services restructure. */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+  margin: 14px 0;
+}
+
+a.card {
+  display: block;
+  text-decoration: none;
+  color: var(--white);
+  background: var(--near-black);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--scarlet);
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+
+a.card:hover {
+  border-color: var(--scarlet);
+  background: #12060a;
+}
+
+a.card h3 { color: var(--white); }
+
+a.card p {
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+
+a.card p:last-child { margin-bottom: 0; }
+
+a.card .card-more {
+  color: var(--scarlet-bright);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+a.card .endorsement {
+  border-left: none;
+  padding: 0;
+  background: none;
+  font-size: 0.9rem;
+}
+
+.page-header {
+  background: var(--black);
+  border-bottom: 3px solid var(--scarlet);
+  padding: 18px 0;
+}
+
+.page-header-inner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+a.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: var(--white);
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.header-shield {
+  width: 54px;
+  height: auto;
+  flex: none;
+}
+
+.back-link {
+  display: inline-block;
+  margin: 18px 0 4px;
+  font-weight: 600;
+}
+
+.cta {
+  background: var(--near-black);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--scarlet);
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin: 20px 0;
+}
+
+.store-links { margin: 0 0 4px; }
+
+.store-links a { font-weight: 600; }
